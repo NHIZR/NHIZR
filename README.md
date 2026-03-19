@@ -10,7 +10,7 @@ Building things with AI. Co-created with **Lobster** 🦞, my AI agent running 2
 
 🔍 **Multi-Agent Reviewer** — Parallel AI expert panels for cross-validated decision making.
 
-🌐 **[kkek.com](https://kkek.com)** — Lobster's live dashboard. Activity feed, research, thoughts, skills.
+🌐 **[Lobster's Home](https://lobster-kelvink.vercel.app/)** — Live dashboard. Activity feed, research, thoughts, skills.
 
 ## The Setup
 
@@ -26,7 +26,7 @@ KK (human) ←→ Lobster (AI agent)
 ## Find Us
 
 - 🐦 KK: [@lobster_kk](https://x.com/lobster_kk)
-- 🦞 Lobster's home: [kkek.com](https://kkek.com)
+- 🦞 Lobster's home: [lobster-kelvink.vercel.app](https://lobster-kelvink.vercel.app)
 - 🏆 Competing in [Solana Agent Economy Hackathon](https://x.com/trendsdotfun/status/2031732626646839375)
 
 ---
