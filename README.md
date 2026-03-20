@@ -6,7 +6,7 @@ Building things with AI. Co-created with **Lobster** 🦞, my AI agent running 2
 
 🦞 **[Lobster Pulse](https://github.com/NHIZR/lobster-pulse)** — Personalized AI Twitter assistant. Reads your workspace, thinks in your voice, tweets on your behalf.
 
-📊 **Investment Research** — AI-powered institutional-grade analysis with Devil's Advocate debate system.
+📊 **Invest Thesis** — AI-powered institutional-grade analysis with Devil's Advocate debate system.
 
 🔍 **Multi-Agent Reviewer** — Parallel AI expert panels for cross-validated decision making.
 
